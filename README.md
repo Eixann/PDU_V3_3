@@ -62,12 +62,6 @@ The OUT2/OUT3 connectors were swapped so every output lane stays on one copper l
 
 J3 (JST-XH 4p to the Jetson): pin 1 NC, pin 2 SDA, pin 3 SCL, pin 4 GND.
 
-> [!IMPORTANT]
-> The Jetson/Pixhawk run from a separate battery, but their ground is already joined to the thruster ground through
-> the ESC PWM leads and J3. Bond the system ground to a BB2 GND bolt with one 18-20 AWG wire so this current does
-> not flow in the thin signal wires, twist SDA/SCL and every PWM lead with its ground, and do not connect the ESC
-> BEC (red) wires to the Pixhawk.
-
 ---
 
 ## Notes
