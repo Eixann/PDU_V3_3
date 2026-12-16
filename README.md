@@ -18,12 +18,6 @@ current of every channel, and cuts all thrusters when the kill switch is pulled.
 The PROFET channel and current-sense chain are copied from
 [dingoPDM-Max](https://github.com/corygrant/dingoPDM-Max) (V1.2 schematic p.7-11).
 
-- **Input:** QS8-S anti-spark connector (J1), soldered to a 5 mm copper VBAT busbar (BB1)
-- **Outputs:** 4 right-angle XT60PW (J5-J8) + 2 stacked XT60 (J14, J15) for the upper board (V2_atas), 2 stacked XT60 GND (J12, J13)
-- **Protection per channel:** short-circuit latch-off (~3 µs), over-temperature, BYG23M flyback, 10 nF output cap; SMCJ17A TVS on VBAT
-- **Current sense:** IS → 1.2 kΩ → 3V3 zener clamp → LM324 follower → ADS7828 (12-bit, I2C 0x48) on J3
-- **Kill:** XT30 (J2) switched battery → TSR 1-2450 → `KILL_EN` → IN/DEN of all 8 PROFETs
-
 > [!WARNING]
 > This board was designed by students for a research vehicle, not by a professional. Use it at your own risk; the
 > designers are not responsible for damage or injury. The busbars (BB1, BB2, BB3) are **mandatory**: without them the
