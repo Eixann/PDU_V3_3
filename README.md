@@ -19,8 +19,8 @@ The PROFET channel and current-sense chain are copied from
 [dingoPDM-Max](https://github.com/corygrant/dingoPDM-Max) (V1.2 schematic p.7-11).
 
 > [!WARNING]
-> This board was designed by students for a research vehicle, not by a professional. Use it at your own risk; the
-> designers are not responsible for damage or injury. The busbars (BB1, BB2, BB3) are **mandatory**.
+> This board was designed by students for a research vehicle, not by a professional. Use it at your own risk (the
+> designers are not responsible for damage or injury). The busbars (BB1, BB2, BB3) are **mandatory**.
 
 ---
 
