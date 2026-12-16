@@ -48,4 +48,5 @@ fp-info-cache
 
 JLC/
 JLCPCB/
-gerbers/PDU_V3_3/PDU_V3_3_busbars.dxf
+gerbers/
+PDU_V3_3/PDU_V3_3_busbars.dxf
