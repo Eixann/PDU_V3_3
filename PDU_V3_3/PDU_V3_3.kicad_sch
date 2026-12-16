@@ -15011,7 +15011,7 @@
 				)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u 25V X7R"
 			(at 250.5 52.07 0)
 			(effects
 				(font
@@ -15019,7 +15019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 246.38 50.8 0)
 			(effects
 				(font
