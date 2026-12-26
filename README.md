@@ -32,18 +32,21 @@ The PROFET channel, the current-sense chain and the 5 V / 3.3 V supply are based
 
 ## Specifications
 
-| Item | Value |
-| --- | --- |
-| Battery | 4S Li-ion/LiPo, 16.8 V max (PROFET V<sub>S(NOR)</sub> 6-18 V, abs. max 28 V) |
-| Channels | 8 × BTS70012-1ESP, 1 thruster each (OUT1-4 bottom, OUT5-8 top) |
-| Design current | 14 A per thruster continuous (112 A total), simulated board max 86 °C at 40 °C ambient with busbars |
-| Boards | 2 × 105 × 70 mm (78.4 mm at the ears), 2 layers, 1 oz copper, 1.6 mm, 24 mm apart |
-| Busbars | 5 mm copper, VBAT and GND, on the outer face of each board |
-| Protection | PROFET only, no fuses |
-| Logic | +5 V (K7805-500R3) → +3V3 (LD1117S33), always on |
-| Controller | ESP32-S3-Zero (ADC1, 8 channels) → TJA1051T/3 → CAN, 120 Ω termination on the board |
-| Current sense | 35.6 mV per A (0.50 V at 14 A) |
-| Fault | latched fault reads ≥ 1100 mV; reset = pull the kill for at least 1 s |
+The PDU runs from a 4S battery, 16.8 V when full. The PROFETs are made for 6-18 V and must never see more than 28 V, so
+don't connect a bigger pack.
+
+Each board has four BTS70012-1ESP switches, one per thruster. OUT1 to OUT4 are on the bottom board, OUT5 to OUT8 on the
+top one. The design current is 14 A per thruster with all eight running, 112 A from the battery. In simulation the
+hottest spot is then about 76 °C in 40 °C air. At 18 A it is about 102 °C, and 20 A is too hot to run continuously.
+There are no fuses. If an output is shorted, its PROFET switches off by itself.
+
+Both boards are 105 × 70 mm (78.4 mm at the ears), 1.6 mm thick, 2 layers with 1 oz copper, and they sit 24 mm apart.
+The battery current runs through 5 mm copper bars bolted and soldered to the outer faces.
+
+A K7805-500R3 makes 5 V and an LD1117S33 makes 3.3 V from it. Both stay on when the kill switch is pulled. An
+ESP32-S3-Zero reads the eight currents and sends them over CAN through a TJA1051T/3, with a 120 Ω terminator already on
+the board. The current signal is 35.6 mV per amp, so 14 A reads 0.50 V. A channel that has tripped reads 1100 mV or more
+and stays off until you pull the kill switch for at least one second.
 
 ---
 

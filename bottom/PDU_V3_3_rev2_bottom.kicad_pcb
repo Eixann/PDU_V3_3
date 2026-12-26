@@ -34671,7 +34671,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "J9 LINK: cable 1-1 ... 8-8"
+	(gr_text "J9 LINK"
 		(at 109.55 83.9 90)
 		(layer "B.SilkS")
 		(uuid "457bfb33-8d2d-45d9-a84b-c8574956a094")
