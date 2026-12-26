@@ -4207,6 +4207,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "R2 = 1k so that KILL_EN drops faster after the kill switch opens.\nKill time 37 ms, worst case 60 ms: THEORETICAL, simulation only. Not measured on a real board yet."
+		(exclude_from_sim no)
+		(at 284.48 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 3 15 178 1)
+			)
+			(justify left top)
+		)
+		(uuid "f4bac9c3-0abb-4950-acd0-e70945adf18a")
+	)
 	(text "dingoPDM-Max V1.2 p.2 supply block (always-on: MCU / CAN / buffers)."
 		(exclude_from_sim no)
 		(at 120.65 96.52 0)

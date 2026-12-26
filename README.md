@@ -80,6 +80,8 @@ CAN: TX = IO13, RX = IO11.
 - The J9-J10 cable goes pin 1 to pin 1. Check it with a meter before power: a reversed cable connects GND to +3V3.
 - Program the ESP32-S3-Zero by USB before you solder it (J3 blocks the USB socket). Later, use TX, RX, GND and the BOOT button.
 - Never connect USB and the battery at the same time.
+- The outputs should be off about 37 ms after the kill switch opens, 60 ms in the worst case. This is still theoretical: the numbers come
+  from simulation and nobody has measured them on a real board yet.
 - The other end of the CAN bus needs its own 120 Ω termination.
 - The ESP32 firmware is not in this repository yet.
 - Gerbers, BOM and pick-and-place are exported from KiCad.
