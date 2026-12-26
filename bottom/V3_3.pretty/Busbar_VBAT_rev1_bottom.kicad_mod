@@ -1,0 +1,18 @@
+(footprint "Busbar_VBAT_rev1_bottom"
+	(version 20241229)
+	(generator "rev1")
+	(layer "F.Cu")
+	(descr "5 mm Cu busbar, outer face, bolted M2 + soldered, cut from rev1_bars.dxf")
+	(property "Reference" "REF**" (at 0 -3 0) (layer "B.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+	(property "Value" "Busbar_VBAT_rev1_bottom" (at 0 3 0) (layer "B.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+	(attr exclude_from_pos_files)
+	(pad "1" smd custom (at 0 0) (size 2 2) (layers "B.Cu" "B.Mask") (zone_connect 2)
+		(options (clearance outline) (anchor circle))
+		(primitives
+				(gr_poly (pts (xy -23.500 -7.600) (xy -25.000 -6.100) (xy -25.000 6.100) (xy -23.500 7.600) (xy -17.500 7.600) (xy -16.000 6.100) (xy -16.000 4.400) (xy -14.500 2.900) (xy -5.500 2.900) (xy -4.000 4.400) (xy -4.000 29.200) (xy -5.500 30.700) (xy -14.500 30.700) (xy -16.000 29.200) (xy -16.000 27.500) (xy -17.500 26.000) (xy -23.500 26.000) (xy -25.000 27.500) (xy -25.000 39.700) (xy -23.500 41.200) (xy -17.500 41.200) (xy -16.000 39.700) (xy -16.000 38.000) (xy -14.500 36.500) (xy -5.500 36.500) (xy -4.000 38.000) (xy -4.000 47.300) (xy -2.500 48.800) (xy 2.500 48.800) (xy 4.000 47.300) (xy 4.000 -13.700) (xy 2.500 -15.200) (xy -2.500 -15.200) (xy -4.000 -13.700) (xy -4.000 -4.400) (xy -5.500 -2.900) (xy -14.500 -2.900) (xy -16.000 -4.400) (xy -16.000 -6.100) (xy -17.500 -7.600)) (width 0) (fill yes))
+		)
+	)
+	(pad "1" thru_hole circle (at 0.000 0.000) (size 4.4 4.4) (drill 2.2) (layers "*.Cu" "*.Mask") (zone_connect 2))
+	(pad "1" thru_hole circle (at 0.000 33.600) (size 4.4 4.4) (drill 2.2) (layers "*.Cu" "*.Mask") (zone_connect 2))
+	(model "${KIPRJMOD}/V3_3.pretty/Busbar_VBAT_rev1_bottom.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)
