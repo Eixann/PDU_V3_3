@@ -1,0 +1,11 @@
+(footprint "Lug_M6_bolt"
+	(version 20241229)
+	(generator "rev1")
+	(layer "F.Cu")
+	(descr "Battery ring lug, bolt through the 5 mm bar and the PCB")
+	(property "Reference" "REF**" (at 0 -7 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+	(property "Value" "Lug_M6_bolt" (at 0 7 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+	(attr exclude_from_pos_files)
+	(fp_circle (center 0 0) (end 5 0) (stroke (width 0.15) (type solid)) (fill no) (layer "F.Fab"))
+	(pad "1" thru_hole circle (at 0 0) (size 9 9) (drill 6.4) (layers "*.Cu" "*.Mask") (zone_connect 2))
+)
